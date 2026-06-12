@@ -101,7 +101,7 @@
                                 </div>
                                 <div>
                                     <p class="text-sm font-bold text-neutral-900">Telepon</p>
-                                    <p class="text-neutral-500 text-sm">+62 812 3456 7890</p>
+                                    <p class="text-neutral-500 text-sm">08xx xxxx xxxx</p>
                                 </div>
                             </div>
 
